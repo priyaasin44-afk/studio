@@ -29,7 +29,7 @@ export default function Home() {
           <h1 className="text-4xl font-bold tracking-tight md:text-6xl font-headline">
             Local Ace
           </h1>
-          <p className="max-w-2xl text-lg md:text-xl text-primary-foreground/80">
+          <p className="max-w-2xl text-lg md:text-xl text-white">
             Your trusted partner for home services. Quality, reliability, and convenience at your fingertips.
           </p>
           <div className="w-full max-w-md">
